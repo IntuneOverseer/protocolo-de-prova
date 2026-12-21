@@ -4,7 +4,15 @@ A protocol for AI assistants (and for people) to handle **diagnosis of complex p
 
 > **No proof, no advance. No counter-proof, no closure.**
 
-*Status: draft 0.2.* · **Português:** [README.md](README.md)
+*Status: draft 0.3.* · **Português:** [README.md](README.md)
+
+<p align="center">
+  <a href="https://github.com/IntuneOverseer/protocolo-de-prova/releases/latest"><img src="assets/button-download-en.svg" alt="Click here to download the protocol" width="420"></a>
+</p>
+
+<p align="center">
+  <img src="assets/protocol-flow-en.svg" alt="Proof Protocol flowchart: symptom, gates G0 to G7, escalation N1 N2 N3 and final statuses" width="720">
+</p>
 
 > **Important notice**
 >
@@ -34,6 +42,7 @@ The case is described generically: no organization, system or person is identifi
 | `PROOF-PROTOCOL.md` | The full protocol (the file you paste into the assistant's instructions) |
 | `environment-profile.example.md` | **Fictional** template of an environment profile |
 | `README.en.md` | This file |
+| `assets/` | Protocol flowchart (SVG and PNG, in Portuguese and English) and the download buttons |
 | `PROTOCOLO-DE-PROVA.md`, `perfil-ambiente.exemplo.md`, `README.md` | Portuguese originals |
 
 ## How to use

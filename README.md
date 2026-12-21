@@ -4,7 +4,15 @@ Um protocolo para assistentes de IA (e para pessoas) conduzirem **diagnóstico d
 
 > **Sem prova não avança. Sem contraprova não fecha.**
 
-*Status: rascunho 0.2.* · **English:** [README.en.md](README.en.md)
+*Status: rascunho 0.3.* · **English:** [README.en.md](README.en.md)
+
+<p align="center">
+  <a href="https://github.com/IntuneOverseer/protocolo-de-prova/releases/latest"><img src="assets/botao-baixar-pt.svg" alt="Clique aqui para baixar o protocolo" width="420"></a>
+</p>
+
+<p align="center">
+  <img src="assets/fluxo-protocolo-pt.svg" alt="Fluxograma do Protocolo de Prova: sintoma, portões G0 a G7, escalonamento N1 N2 N3 e status finais" width="720">
+</p>
 
 > **Aviso importante / Important notice**
 >
@@ -38,6 +46,7 @@ O caso é descrito de forma genérica: nenhuma organização, sistema ou pessoa 
 | `perfil-ambiente.exemplo.md` | Modelo **fictício** de perfil de ambiente |
 | `PROOF-PROTOCOL.md`, `README.en.md`, `environment-profile.example.md` | Versão em inglês dos três arquivos acima |
 | `README.md` | Este arquivo |
+| `assets/` | Fluxograma do protocolo (SVG e PNG, em português e inglês) e os botões de download |
 
 ## Como usar
 
