@@ -4,7 +4,7 @@ A protocol for AI assistants (and for people) to handle **diagnosis of complex p
 
 > **No proof, no advance. No counter-proof, no closure.**
 
-*Status: draft 0.3.* · **Português:** [README.md](README.md)
+*Status: draft 0.3 · companion material 0.3.1.* · **Português:** [README.md](README.md)
 
 <p align="center">
   <a href="https://github.com/IntuneOverseer/protocolo-de-prova/releases/latest"><img src="assets/button-download-en.svg" alt="Click here to download the protocol" width="420"></a>
@@ -43,6 +43,7 @@ The case is described generically: no organization, system or person is identifi
 | `environment-profile.example.md` | **Fictional** template of an environment profile |
 | `README.en.md` | This file |
 | `assets/` | Protocol flowchart (SVG and PNG, in Portuguese and English) and the download buttons |
+| `docs/` | PDF guide to explain the protocol in an interview, with flowchart, gates, a fictional example and likely questions: [English](docs/proof-protocol-interview-guide-v0.3.1.pdf) and [Portuguese](docs/protocolo-de-prova-entrevista-v0.3.1.pdf) |
 | `PROTOCOLO-DE-PROVA.md`, `perfil-ambiente.exemplo.md`, `README.md` | Portuguese originals |
 
 ## How to use

@@ -4,7 +4,7 @@ Um protocolo para assistentes de IA (e para pessoas) conduzirem **diagnóstico d
 
 > **Sem prova não avança. Sem contraprova não fecha.**
 
-*Status: rascunho 0.3.* · **English:** [README.en.md](README.en.md)
+*Status: rascunho 0.3 · material de apoio 0.3.1.* · **English:** [README.en.md](README.en.md)
 
 <p align="center">
   <a href="https://github.com/IntuneOverseer/protocolo-de-prova/releases/latest"><img src="assets/botao-baixar-pt.svg" alt="Clique aqui para baixar o protocolo" width="420"></a>
@@ -47,6 +47,7 @@ O caso é descrito de forma genérica: nenhuma organização, sistema ou pessoa 
 | `PROOF-PROTOCOL.md`, `README.en.md`, `environment-profile.example.md` | Versão em inglês dos três arquivos acima |
 | `README.md` | Este arquivo |
 | `assets/` | Fluxograma do protocolo (SVG e PNG, em português e inglês) e os botões de download |
+| `docs/` | Guia em PDF para explicar o protocolo em entrevista, com fluxograma, portões, exemplo fictício e perguntas prováveis: [português](docs/protocolo-de-prova-entrevista-v0.3.1.pdf) e [inglês](docs/proof-protocol-interview-guide-v0.3.1.pdf) |
 
 ## Como usar
 
