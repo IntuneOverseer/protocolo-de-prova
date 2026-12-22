@@ -1,0 +1,14 @@
+{
+  "name": "protocolo-de-prova",
+  "owner": { "name": "KaLeK" },
+  "metadata": { "description": "Protocolo de Prova (Proof Protocol): método de diagnóstico com prova e contraprova." },
+  "plugins": [
+    {
+      "name": "protocolo-de-prova",
+      "source": "./plugins/protocolo-de-prova",
+      "description": "Skill do Protocolo de Prova / Proof Protocol: portões G0 a G7, hipóteses em camadas, rollback antes de alterar e contraprova antes de fechar.",
+      "version": "0.3.2",
+      "license": "MIT"
+    }
+  ]
+}

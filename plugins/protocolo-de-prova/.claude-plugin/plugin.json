@@ -1,0 +1,22 @@
+{
+  "name": "protocolo-de-prova",
+  "version": "0.3.2",
+  "description": "Protocolo de Prova / Proof Protocol: evidence-first method for diagnosing complex technical problems, closing tickets and authorized reverse engineering. Sem prova não avança. Sem contraprova não fecha.",
+  "author": {
+    "name": "KaLeK"
+  },
+  "homepage": "https://github.com/IntuneOverseer/protocolo-de-prova",
+  "repository": "https://github.com/IntuneOverseer/protocolo-de-prova",
+  "license": "MIT",
+  "keywords": [
+    "troubleshooting",
+    "diagnosis",
+    "root-cause",
+    "counter-proof",
+    "rollback",
+    "reverse-engineering",
+    "sre",
+    "infrastructure"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

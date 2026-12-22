@@ -4,7 +4,7 @@ A protocol for AI assistants (and for people) to handle **diagnosis of complex p
 
 > **No proof, no advance. No counter-proof, no closure.**
 
-*Status: draft 0.3 · companion material 0.3.1.* · **Português:** [README.md](README.md)
+*Status: draft 0.3 · companion material 0.3.2.* · **Português:** [README.md](README.md)
 
 <p align="center">
   <a href="https://github.com/IntuneOverseer/protocolo-de-prova/releases/latest"><img src="assets/button-download-en.svg" alt="Click here to download the protocol" width="420"></a>
@@ -43,6 +43,7 @@ The case is described generically: no organization, system or person is identifi
 | `environment-profile.example.md` | **Fictional** template of an environment profile |
 | `README.en.md` | This file |
 | `assets/` | Protocol flowchart (SVG and PNG, in Portuguese and English) and the download buttons |
+| `.claude-plugin/`, `plugins/` | The `protocolo-de-prova` plugin and skill (Claude Code and claude.ai), with the protocol in Portuguese and English |
 | `docs/` | PDF guide to explain the protocol in an interview, with flowchart, gates, a fictional example and likely questions: [English](docs/proof-protocol-interview-guide-v0.3.1.pdf) and [Portuguese](docs/protocolo-de-prova-entrevista-v0.3.1.pdf) |
 | `PROTOCOLO-DE-PROVA.md`, `perfil-ambiente.exemplo.md`, `README.md` | Portuguese originals |
 
@@ -52,6 +53,18 @@ The case is described generically: no organization, system or person is identifi
 2. Start the problem as usual. The assistant will ask for the **context** (where it runs, shell, user, privilege, read or change) and only advance once it has the requested evidence.
 3. Run the commands **yourself** and return the **complete** output. The assistant does not run anything in production.
 4. Close the case with the formal note. The status is only RESOLVED with a proven cause and counter-proof.
+
+## Install as a skill or plugin
+
+Besides pasting the file into your instructions, the protocol can be installed as a **skill/plugin** with the same name, `protocolo-de-prova`: the assistant applies the method on its own when a request involves diagnosis, root cause, tickets or authorized reverse engineering. The skill carries the full protocol **in Portuguese and in English**.
+
+- **Claude Code (plugin), straight from this repository:**
+  ```
+  /plugin marketplace add IntuneOverseer/protocolo-de-prova
+  /plugin install protocolo-de-prova@protocolo-de-prova
+  ```
+- **claude.ai (skill):** download `protocolo-de-prova-skill-v0.3.2.skill` from the [latest Release](https://github.com/IntuneOverseer/protocolo-de-prova/releases/latest) and upload it under Settings, Capabilities, Skills. Availability depends on your plan and organization.
+- **Plugin as a zip:** `protocolo-de-prova-plugin-v0.3.2.zip`, on the same Release.
 
 ## How it learns your environment
 

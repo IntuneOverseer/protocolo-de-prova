@@ -4,7 +4,7 @@ Um protocolo para assistentes de IA (e para pessoas) conduzirem **diagnóstico d
 
 > **Sem prova não avança. Sem contraprova não fecha.**
 
-*Status: rascunho 0.3 · material de apoio 0.3.1.* · **English:** [README.en.md](README.en.md)
+*Status: rascunho 0.3 · material de apoio 0.3.2.* · **English:** [README.en.md](README.en.md)
 
 <p align="center">
   <a href="https://github.com/IntuneOverseer/protocolo-de-prova/releases/latest"><img src="assets/botao-baixar-pt.svg" alt="Clique aqui para baixar o protocolo" width="420"></a>
@@ -47,6 +47,7 @@ O caso é descrito de forma genérica: nenhuma organização, sistema ou pessoa 
 | `PROOF-PROTOCOL.md`, `README.en.md`, `environment-profile.example.md` | Versão em inglês dos três arquivos acima |
 | `README.md` | Este arquivo |
 | `assets/` | Fluxograma do protocolo (SVG e PNG, em português e inglês) e os botões de download |
+| `.claude-plugin/`, `plugins/` | Plugin e skill `protocolo-de-prova` (Claude Code e claude.ai), com o protocolo em português e inglês |
 | `docs/` | Guia em PDF para explicar o protocolo em entrevista, com fluxograma, portões, exemplo fictício e perguntas prováveis: [português](docs/protocolo-de-prova-entrevista-v0.3.1.pdf) e [inglês](docs/proof-protocol-interview-guide-v0.3.1.pdf) |
 
 ## Como usar
@@ -55,6 +56,18 @@ O caso é descrito de forma genérica: nenhuma organização, sistema ou pessoa 
 2. Comece o problema normalmente. O assistente vai perguntar o **contexto** (onde roda, shell, usuário, privilégio, leitura ou alteração) e só avançar quando tiver a evidência pedida.
 3. Execute os comandos **você mesmo** e devolva a saída **completa**. O assistente não executa nada em produção.
 4. Feche o caso com a nota formal. O status só é RESOLVIDO com causa provada e contraprova.
+
+## Instalar como skill ou plugin
+
+Além de colar o arquivo nas instruções, o protocolo pode ser instalado como **skill/plugin** com o mesmo nome, `protocolo-de-prova`: o assistente passa a usar o método sozinho quando o pedido envolve diagnóstico, causa raiz, chamado ou engenharia reversa autorizada. A skill traz o protocolo completo **em português e em inglês**.
+
+- **Claude Code (plugin), direto deste repositório:**
+  ```
+  /plugin marketplace add IntuneOverseer/protocolo-de-prova
+  /plugin install protocolo-de-prova@protocolo-de-prova
+  ```
+- **claude.ai (skill):** baixe o arquivo `protocolo-de-prova-skill-v0.3.2.skill` na [última Release](https://github.com/IntuneOverseer/protocolo-de-prova/releases/latest) e envie em Configurações, Capacidades, Skills. A disponibilidade depende do plano e da organização.
+- **Plugin em zip:** `protocolo-de-prova-plugin-v0.3.2.zip`, na mesma Release.
 
 ## Como ele aprende o seu ambiente
 
